@@ -13,7 +13,7 @@ const PROJECTS = [
     name: "BarberSoft",
     categories: ["backend", "fullstack"],
     description:
-      "Sistema web de gestión para barbería en Python/Flask 3 + SQLite + Gunicorn endurecido bajo OWASP (CSP con nonce por solicitud, CSRF, rate-limit HMAC-SHA256, detección de conflictos de citas, backups atómicos y demo en vivo en Render: admin@barbersoft.demo / DemoBarber2026!).",
+      "Sistema web de gestión para barbería en Python/Flask 3 + SQLite + Gunicorn endurecido bajo OWASP (CSP con nonce por solicitud, CSRF, rate-limit HMAC-SHA256, detección de conflictos de citas, backups atómicos y demo en vivo en Render con acceso en 1 clic).",
     tags: ["Python", "Flask 3", "OWASP", "SQLite", "Docker", "Render"],
     repo: "https://github.com/Dereeck11/BarberSoft",
     ciBadge: "https://github.com/Dereeck11/BarberSoft/actions/workflows/ci.yml/badge.svg",
